@@ -1,0 +1,209 @@
+
+body {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #2e3a59;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.sidebar.collapsed {
+    width: 80px;
+}
+
+.sidebar .nav-link {
+    color: #fff;
+    padding: 12px 17px;
+    font-size: 14px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #1e2a40;
+}
+
+.sidebar i {
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+
+.sidebar.collapsed .link-text {
+    display: none;
+}
+
+.sidebar-header {
+    padding: 10px;
+    border-bottom: 1px solid #3b486b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar.collapsed .sidebar-header {
+    justify-content: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.sidebar.collapsed .logo-container {
+    display: none;
+}
+
+.logo-img {
+    height: 40px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+.toggle-btn {
+    font-size: 22px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.content-area {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.topbar {
+    background-color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+}
+
+.left-section img.logo {
+    height: 40px;
+    width: 40px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.left-section h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.bell-icon {
+    font-size: 24px;
+    cursor: pointer;
+    background: linear-gradient(45deg, red, blue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes vibrate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    20% {
+        transform: rotate(-10deg);
+    }
+
+    40% {
+        transform: rotate(10deg);
+    }
+
+    60% {
+        transform: rotate(-10deg);
+    }
+
+    80% {
+        transform: rotate(10deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.bell-icon.vibrating {
+    animation: vibrate 0.4s infinite;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    line-height: 1.2;
+    text-align: right;
+}
+
+.user-info .name {
+    font-weight: bold;
+}
+
+.profile-pic {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* boby ke ander ju cards he  */
+.course-card {
+    /* border-radius: 1rem; */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    /* margin-bottom: 2rem; */
+
+}
+
+.course-header {
+    background-color: #0d6efd;
+    color: white;
+    padding: 1rem;
+}
+
+.instructor-info img {
+
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    /* border-radius: 50%; */
+}
+
+.icon-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #333;
+    text-decoration: none;
+}
+
+.icon-text i {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: #0d6efd;
+}
+
+.icon-section {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-top: 1px solid #ddd;
+}
